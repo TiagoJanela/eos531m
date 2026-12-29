@@ -21,7 +21,7 @@
       "label_type": "continuous",
       "label_rule": "half-life in human liver microsomes, log10(min)",
       "n_excluded": 0,
-      "n_dropped": 0,
+      "n_dropped": 677,
       "n_unparseable_smiles": 0,
       "source": "https://github.com/ersilia-os/eos531m/blob/b865d2f11be5005fee294cbe3a65dd639aca1eda/model/checkpoints/training_reference.csv",
       "dataset_url": "https://doi.org/10.64898/2026.07.02.736062",
@@ -31,7 +31,7 @@
       "data_license_basis": "repo-license",
       "evidence": "Stored file byte-identical to model/checkpoints/training_reference.csv in ersilia-os/eos531m (sha256 b1e52071...). predhlm_predict.py loads 5 fold models (RDKit2D + XGBoost) from model/checkpoints/fold_0..4. The authors' first repository is gone; this copy has the same content as their file had.",
       "confidence": "high",
-      "note": "Test set: 1,179 compounds, no overlap, not stored. The authors merged duplicates and removed IQR outliers (k = 1.5) before splitting. Values mix measured half-lives with half-lives derived from percent remaining at 30 min (KCB)."
+      "note": "Test set: 1,179 compounds, no overlap, not stored. The authors averaged duplicates and then removed 677 of the 12,467 compounds as outliers (IQR, k = 1.5), before the split; n_dropped counts those 677. Values mix measured half-lives with half-lives derived from percent remaining at 30 min (KCB)."
     },
     {
       "name": "pred_std",
